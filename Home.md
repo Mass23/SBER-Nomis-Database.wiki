@@ -21,3 +21,13 @@ e.g.
 |GL1_up_3   | 25.6        |
 |GL1_dw_1   | 40.6        |
 
+## 1.3 Metrics and units
+
+|Metric                       |Metric ID    |Unit        |
+|-----------------------------|-------------|------------|
+|Dissolved organic carbon     | DOC         |            |
+|Dissolved organic carbon     | DOC         |            |
+|Dissolved organic carbon     | DOC         |            |
+|Dissolved organic carbon     | DOC         |            |
+|Dissolved organic carbon     | DOC         |            |
+|Dissolved organic carbon     | DOC         |            |
