@@ -10,7 +10,7 @@ Welcome to the SBER-Nomis-Database wiki!
 ## 1.2 Values specifications
 
 - Patch ID: GlacierID_Location_SampleNumber
-- Replicates: _1 , _2 , etc.
+- Replicates: metric_1[unit] , metric_2[unit] , etc.
 - no value: NA
 
 e.g.
@@ -23,6 +23,7 @@ e.g.
 |GL1_dw_1   | 40.6        |
 
 ## 1.3 Metrics and units
+This section contains a list of all the samples-specific and glacier-specific metrics with the corresponding unit and replicate number.
 
 **Samples metrics**
 
