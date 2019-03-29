@@ -2,8 +2,14 @@ Welcome to the SBER-Nomis-Database wiki!
 
 # 1. Input files format
 
+## 1.1 File specification
+
 - File extension: .tsv
 - Column separation: \t
+
+## 1.2 Values specifications
+
+- Patch ID: GlacierID_Location_SampleNumber
 - no value: NA
 
 e.g.
