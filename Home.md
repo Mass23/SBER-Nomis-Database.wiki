@@ -29,12 +29,12 @@ This section contains a list of all the samples-specific and glacier-specific me
 
 |Metric                                |Metric ID    |Unit        |Replicates  |
 |--------------------------------------|-------------|------------|------------|
-|Date                                  | date        |            |NA          |
-|Time                                  | time        |            |NA          |
-|Longitude                             | DOC         |            |NA          |
-|Latitude                              | DOC         |            |NA          |
-|Water temperature                     | water_temp  |°C          |NA          |
-|pH                                    | ph          |pH          |NA          |
+|Date                                  | date        |            |*NA*        |
+|Time                                  | time        |            |*NA*        |
+|Longitude                             | DOC         |            |*NA*        |
+|Latitude                              | DOC         |            |*NA*        |
+|Water temperature                     | water_temp  |°C          |*NA*        |
+|pH                                    | ph          |pH          |*NA*        |
 |Conductivity                          |             |            |            |
 |Turbidity                             |             |            |            |
 |Chlorophyll-A                         | CHLA        |μg/g        |3           |
