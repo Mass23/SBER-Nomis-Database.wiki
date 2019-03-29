@@ -28,17 +28,25 @@ This section contains a list of all the samples-specific and glacier-specific me
 **Samples metrics**
 
 |Metric                                |Metric ID    |Unit        |Replicates  |
-|-----------------------------         |-------------|------------|------------|
+|--------------------------------------|-------------|------------|------------|
+|Date                                  | date        |            |NA          |
+|Time                                  | time        |            |NA          |
+|Longitude                             | DOC         |            |NA          |
+|Latitude                              | DOC         |            |NA          |
+|Water temperature                     | water_temp  |°C          |NA          |
+|pH                                    | ph          |pH          |NA          |
+|Conductivity                          |             |            |            |
+|Turbidity                             |             |            |            |
 |Chlorophyll-A                         | CHLA        |μg/g        |3           |
 |Extracelullar polymeric substances    | EPS         |μgC/g       |            |
-|Enzyme 1: α -glucosidase              | AP          |            |            |
-|Enzyme 2:               | EEA2        |             |            |            |
-|Enzyme 3:               | EEA3        |             |            |            |
-|Enzyme 4:               | EEA4        |             |            |            |
-|Enzyme 5:               | DOC         |             |            |            |
-|Dissolved organic carbon              | BP          |            |            |
+|Enzyme 1: α -glucosidase              | e1_AP       |            |            |
+|Enzyme 2:                             | e2_         |            |            |            
+|Enzyme 3:                             | e3_         |            |            |            
+|Enzyme 4:                             | e4_         |            |            |            
+|Enzyme 5:                             | e5_         |            |            |            
+|                                      | BP          |            |            |
 |Dissolved organic carbon              | DOC         |            |            |
-|Dissolved organic carbon              | RESP        |            |            |
+|Respiration                           | RESP        |            |            |
 |Mineral 1:                            |             |            |            |
 |Mineral 2:                            |             |            |            |
 |Mineral 3:                            |             |            |            |
