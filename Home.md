@@ -29,7 +29,7 @@ This section contains a list of all the samples-specific and glacier-specific me
 
 |Metric                                |Metric ID    |Unit        |Replicates  |
 |--------------------------------------|-------------|------------|------------|
-|Date                                  | date        |            |*NA*        |
+|Date                                  | date        |            |<span style="color:grey">some*NA*        |
 |Time                                  | time        |            |*NA*        |
 |Longitude                             | DOC         |            |*NA*        |
 |Latitude                              | DOC         |            |*NA*        |
