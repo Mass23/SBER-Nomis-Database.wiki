@@ -35,8 +35,8 @@ This section contains a list of all the samples-specific and glacier-specific me
 |Latitude                                | DOC         |            |*NA*        |
 |Water temperature                       | water_temp  |°C          |*NA*        |
 |pH                                      | ph          |pH          |*NA*        |
-|Conductivity                            |             |            |            |
-|Turbidity                               |             |            |            |
+|Conductivity                            | cond        |μS/cm       |1           |
+|Turbidity                               | turb        |NTU         |1           |
 |Chlorophyll-A                           | CHLA        |μg/g        |3           |
 |Extracelullar polymeric substances      | EPS         |μgC/g       |            |
 |Enzyme 1: α-1,4-glucosidase             | e1_AG       |nmol/g/h    |3           |
@@ -46,7 +46,7 @@ This section contains a list of all the samples-specific and glacier-specific me
 |Enzyme 5: Acid (alkaline) phosphatase   | e5_AP       |nmol/g/h    |3           |            
 |Bacterial-productivity                  | BP          |            |            |
 |Dissolved organic carbon                | DOC         |μg/l        |            |
-|Respiration                             | RESP        |            |            |
+|Respiration                             | resp        |            |            |
 |Mineral 1:                              |             |            |            |
 |Mineral 2:                              |             |            |            |
 |Mineral 3:                              |             |            |            |
