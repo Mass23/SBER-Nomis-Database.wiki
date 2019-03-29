@@ -23,11 +23,28 @@ e.g.
 
 ## 1.3 Metrics and units
 
-|Metric                       |Metric ID    |Unit        |
-|-----------------------------|-------------|------------|
-|Dissolved organic carbon     | DOC         |            |
-|Dissolved organic carbon     | DOC         |            |
-|Dissolved organic carbon     | DOC         |            |
-|Dissolved organic carbon     | DOC         |            |
-|Dissolved organic carbon     | DOC         |            |
-|Dissolved organic carbon     | DOC         |            |
+**Samples metrics**
+
+|Metric                                |Metric ID    |Unit        |Replicates  |
+|-----------------------------         |-------------|------------|------------|
+|Chlorophyll-A                         | CHLA        |μg/g        |3           |
+|Extracelullar polymeric substances    | EPS         |μgC/g       |            |
+|Enzyme 1: α -glucosidase              | AP          |            |            |
+|Enzyme 2:               | EEA2        |             |            |            |
+|Enzyme 3:               | EEA3        |             |            |            |
+|Enzyme 4:               | EEA4        |             |            |            |
+|Enzyme 5:               | DOC         |             |            |            |
+|Dissolved organic carbon              | BP          |            |            |
+|Dissolved organic carbon              | DOC         |            |            |
+|Dissolved organic carbon              | RESP        |            |            |
+|Mineral 1:                            |             |            |            |
+|Mineral 2:                            |             |            |            |
+|Mineral 3:                            |             |            |            |
+|Mineral 4:                            |             |            |            |
+|Mineral 5:                            |             |            |            |
+|Dissolved organic carbon              | DOC         |            |            |
+
+**Glaciers metrics**
+
+|Metric                                |Metric ID    |Unit        |Replicates  |
+|-----------------------------         |-------------|------------|------------|
