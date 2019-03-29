@@ -10,6 +10,7 @@ Welcome to the SBER-Nomis-Database wiki!
 ## 1.2 Values specifications
 
 - Patch ID: GlacierID_Location_SampleNumber
+- Replicates: _1 , _2 , etc.
 - no value: NA
 
 e.g.
