@@ -23,7 +23,7 @@ Welcome to the SBER-Nomis-Database wiki!
 ## 1.3 Metrics and units
 This section contains a list of all the samples-specific and glacier-specific metrics with the corresponding unit and replicate number.
 
-**Samples metrics**
+### 1.3.1 Samples metrics
 
 |Metric                                  |Metric ID    |Unit        |Replicates  |
 |----------------------------------------|-------------|------------|------------|
@@ -60,7 +60,7 @@ This section contains a list of all the samples-specific and glacier-specific me
 |Nutrients 3:                            |n3_          |μg/l        |            |
 |Nutrients 4:                            |n4_          |μg/l        |            |
 
-**Glaciers metrics**
+### 1.3.2 Glaciers metrics
 
 |metric                                |metric ID    |unit        |
 |--------------------------------------|-------------|------------|
