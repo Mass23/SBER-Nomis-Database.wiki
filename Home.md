@@ -31,7 +31,7 @@ This section contains a list of all the samples-specific and glacier-specific me
 |Time                                    |time         |            |*NA*        |
 |Longitude                               |long         |            |*NA*        |
 |Latitude                                |lat          |            |*NA*        |
-|Water temperature                       |water_temp   |°C          |*NA*        |
+|Water temperature                       |water_temp   |℃           |*NA*        |
 |pH                                      |ph           |pH          |*NA*        |
 |Conductivity                            |cond         |μS/cm       |1           |
 |Turbidity                               |turb         |NTU         |1           |
@@ -84,7 +84,7 @@ This section contains a list of all the samples-specific and glacier-specific me
 |Date                                  |date         |TO DEFINE   |
 |Time                                  |time         |TO DEFINE   |
 |Weather                               |weather      |*NA*        |
-|Water temperature                     |wat_temp     |°C          |
+|Water temperature                     |wat_temp     |℃           |
 |Turbidity                             |turb         |NTU         |
 |02 concentration measure              |02_measure   |mg/l        |
 |02 concentration proportion           |02_proportion|%           |
