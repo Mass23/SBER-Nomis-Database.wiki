@@ -13,7 +13,7 @@ Welcome to the SBER-Nomis-Database wiki!
 - Location: UP or DN
 - Patch: 1,2 or 3
 
-|Glacier    |Location     |Patch        | metric[unit]|
+|glacier    |location     |patch        | metric[unit]|
 |-----------|-------------|-------------|-------------|
 |GL1        |UP           |1            |45.6         |
 |GL1        |UP           |2            |35.6         |
@@ -62,11 +62,33 @@ This section contains a list of all the samples-specific and glacier-specific me
 
 **Glaciers metrics**
 
-|Metric                                |Metric ID    |Unit        |
+|metric                                |metric ID    |unit        |
 |--------------------------------------|-------------|------------|
-|ID of the glacier                     |GlacierID    |*NA*        |
-|ID of the glacier                     |GlacierID    |*NA*        |
-|ID of the glacier                     |GlacierID    |*NA*        |
-|ID of the glacier                     |GlacierID    |*NA*        |
-|ID of the glacier                     |GlacierID    |*NA*        |
-|ID of the glacier                     |GlacierID    |*NA*        |
+|ID of the glacier                     |glacier      |*NA*        |
+|Name of the glacier                   |name         |*NA*        |
+|GLIMS ID                              |GLIMSID      |*NA*        |
+|Country                               |country      |*NA*        |
+|Surface area                          |SA           |km2         |
+|Glacier minimal elevation             |gl_min_el    |m           |
+|Glacier maximal elevation             |gl_max_el    |m           |
+|Mass balance                          |MB           |TO DISCUSS  |
+|Up to down distance                   |up_dn_dist   |km.         |
+|Location                              |location     |*NA*        |
+|Longitude                             |longitude    |TO DEFINE   |
+|Latitude                              |latitude     |TO DEFINE   |
+|Elevation (based on google earth)     |EL           |m           |
+|Distance from snout                   |snout_dist   |m           |
+|Debris coverage                       |DC           |*NA*        |
+|Waterfall before sampling point       |waterfall    |*NA*        |
+|Surrounding vegetation                |veg          |1/0         |
+|Date                                  |date.        |TO DEFINE   |
+|Weather                               |weather      |*NA*        |
+|Water temperature                     |wat_temp     |°C          |
+|Turbidity                             |Turb         |NTU         |
+|02 concentration measure              |02_measure   |mg/l        |
+|02 concentration proportion           |02_proportion|%           |
+|pH                                    |ph           |*NA*        |
+|Potential                             |pot          |mV          |
+|Conductivity                          |cond         |μS/cm       |
+|Air CO2 concentration                 |air_c02      |ppm         |
+|Conductivity                          |w_pco2       |uatm        |
