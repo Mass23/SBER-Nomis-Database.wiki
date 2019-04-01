@@ -62,5 +62,11 @@ This section contains a list of all the samples-specific and glacier-specific me
 
 **Glaciers metrics**
 
-|Metric                                |Metric ID    |Unit        |Replicates  |
-|-----------------------------         |-------------|------------|------------|
+|Metric                                |Metric ID    |Unit        |
+|--------------------------------------|-------------|------------|
+|ID of the glacier                     |GlacierID    |*NA*        |
+|ID of the glacier                     |GlacierID    |*NA*        |
+|ID of the glacier                     |GlacierID    |*NA*        |
+|ID of the glacier                     |GlacierID    |*NA*        |
+|ID of the glacier                     |GlacierID    |*NA*        |
+|ID of the glacier                     |GlacierID    |*NA*        |
