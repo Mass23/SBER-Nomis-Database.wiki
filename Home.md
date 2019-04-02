@@ -33,7 +33,7 @@ This section contains a list of all the samples-specific and glacier-specific me
 |Latitude                                |lat          |            |*NA*        |
 |Water temperature                       |water_temp   |℃           |*NA*        |
 |pH                                      |ph           |pH          |*NA*        |
-|Conductivity                            |cond         |μS/cm       |1           |
+|Conductivity                            |Eh           |μS/cm       |1           |
 |Turbidity                               |turb         |NTU         |1           |
 |Chlorophyll-A                           |CHLA         |μg/g        |3           |
 |Extracelullar polymeric substances      |EPS          |μgC/g       |            |
@@ -54,7 +54,8 @@ This section contains a list of all the samples-specific and glacier-specific me
 |Ion 2:                                  |i2_          |μg/l        |            |
 |Ion 3:                                  |i3_          |μg/l        |            |
 |Ion 4:                                  |i4_          |μg/l        |            |
-|Water bacterial abundance               |wBA          |            |            |
+|Water bacterial abundance               |wBA          |cell/ml     |            |
+|Sediment bacterial abundance            |sBA          |cell/g      |            |
 |Nutrients 1:                            |n1_          |μg/l        |            |
 |Nutrients 2:                            |n2_          |μg/l        |            |
 |Nutrients 3:                            |n3_          |μg/l        |            |
