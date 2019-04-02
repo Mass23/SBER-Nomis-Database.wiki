@@ -92,4 +92,4 @@ This section contains a list of all the samples-specific and glacier-specific me
 |Potential                             |pot          |mV          |
 |Conductivity                          |cond         |μS/cm       |
 |Air CO2 concentration                 |air_c02      |ppm         |
-|Conductivity                          |w_pco2       |uatm        |
+|Water CO2 concentration               |w_pco2       |uatm        |
