@@ -76,14 +76,14 @@ This section contains a list of all the samples-specific and glacier-specific me
 |Up to down distance                   |up_dn_dist       |km.             |
 |Location                              |location         |*NA*            |
 |Longitude                             |longitude        |decimal degrees |
-|Latitude                              |latitude         |TO DEFINE       |
+|Latitude                              |latitude         |decimal degrees |
 |Elevation (based on google earth)     |EL               |m               |
 |Distance from snout                   |snout_dist       |m               |
 |Debris coverage                       |DC               |1/0             |
 |Waterfall before sampling point       |waterfall        |1/0             |
 |Surrounding vegetation                |veg              |1/0             |
-|Date                                  |date             |TO DEFINE       |
-|Time                                  |time             |TO DEFINE       |
+|Date                                  |date             |YYYY/MM/DD      |
+|Time                                  |time             |HH:MM:SS+HH:MM  |
 |Weather                               |weather          |*NA*            |
 |Water temperature                     |wat_temp         |℃               |
 |Turbidity                             |turb             |NTU             |
