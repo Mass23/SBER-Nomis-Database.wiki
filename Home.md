@@ -4,8 +4,8 @@ Welcome to the SBER-Nomis-Database wiki!
 
 ## 1.1 File specification
 
-- File extension: .tsv
-- Column separation: \t
+- File extension: .csv
+- Column separation: ,
 
 ## 1.2 Values specifications
 
