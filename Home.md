@@ -27,6 +27,7 @@ This section contains a list of all the samples-specific and glacier-specific me
 
 |Metric                                  |Metric ID    |Unit             |Replicates  |
 |----------------------------------------|-------------|-----------------|------------|
+|Country                                 |country      |str              |            |
 |Sampling date                           |date         |YYYY/MM/DD       |            |
 |Sampling time                           |time         |HH:MM            |            |
 |Longitude                               |long         |decimal degrees  |            |
