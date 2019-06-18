@@ -44,6 +44,9 @@ This section contains a list of all the samples-specific and glacier-specific me
 
 ### 1.3.2 Microbial metrics
 
+
+|Metric                                  |Metric ID    |Unit             |Replicates  |
+|----------------------------------------|-------------|-----------------|------------|
 |Chlorophyll-A                           |CHLA         |μg/g             |3           |
 |Extracelullar polymeric substances      |EPS          |μgC/g            |            |
 |Enzyme 1: α-1,4-glucosidase             |e1_AG        |nmol/g/h         |3           |
@@ -56,6 +59,8 @@ This section contains a list of all the samples-specific and glacier-specific me
 
 ### 1.3.3 Biogeochemical metrics
 
+|Metric                                  |Metric ID    |Unit             |Replicates  |
+|----------------------------------------|-------------|-----------------|------------|
 |Dissolved organic carbon                |DOC          |μg/l             |            |
 |Respiration                             |resp         |                 |            |
 |Absorbance at 254 nm	                 |Abs254       |m-1              |            |
@@ -111,7 +116,7 @@ This section contains a list of all the samples-specific and glacier-specific me
 |Glacier surface area                  |SA               |km2             |
 |Glacier minimal elevation             |gl_min_el        |m               |
 |Glacier maximal elevation             |gl_max_el        |m               |
-|Mass balance information              |MB               |TO DISCUSS      |
+|Mass balance information              |MB               |boolean         |
 |Upper sampling point distance to snout|snout_dist       |km              |
 |Upper to lower sampling point distance|up_dn_dist       |km              |
 |Ice volume loss between upper/lower   |ΔV               |km3             |
