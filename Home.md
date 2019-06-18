@@ -27,14 +27,14 @@ This section contains a list of all the samples-specific and glacier-specific me
 
 |Metric                                  |Metric ID    |Unit             |Replicates  |
 |----------------------------------------|-------------|-----------------|------------|
-|Country                                 |country      |str              |            |
-|Sampling date                           |date         |YYYY/MM/DD       |            |
-|Sampling time                           |time         |HH:MM            |            |
-|Longitude                               |long         |decimal degrees  |            |
-|Latitude                                |lat          |decimal degrees  |            |
-|Altitude                                |alt          |m.a.s.l.         |            |
-|Water temperature                       |water_temp   |℃               |            |
-|pH                                      |ph           |pH               |            |
+|Country                                 |country      |str              |1           |
+|Sampling date                           |date         |YYYY/MM/DD       |1           |
+|Sampling time                           |time         |HH:MM            |1           |
+|Longitude                               |long         |decimal degrees  |1           |
+|Latitude                                |lat          |decimal degrees  |1           |
+|Altitude                                |alt          |m.a.s.l.         |1           |
+|Water temperature                       |water_temp   |℃               |1           |
+|pH                                      |ph           |pH               |1           |
 |Conductivity                            |Eh           |μS cm-1          |1           |
 |Turbidity                               |turb         |NTU              |1           |
 |Dissolved oxygen                        |DO           |mg l-1           |            |
@@ -49,7 +49,7 @@ This section contains a list of all the samples-specific and glacier-specific me
 |Metric                                  |Metric ID    |Unit             |Replicates  |
 |----------------------------------------|-------------|-----------------|------------|
 |Chlorophyll-A                           |CHLA         |μg g-1           |3           |
-|Extracelullar polymeric substances      |EPS          |μgC g-1          |            |
+|Extracelullar polymeric substances      |EPS          |μgC g-1          |1           |
 |Enzyme 1: α-1,4-glucosidase             |e1_AG        |nmol g-1 h-1     |3           |
 |Enzyme 2: β-1,4-glucosidase             |e2_BG        |nmol g-1 h-1     |3           |            
 |Enzyme 3: leucine aminopeptidase        |e3_LAP       |nmol g-1 h-1     |3           |            
