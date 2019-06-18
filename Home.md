@@ -109,7 +109,7 @@ This section contains a list of all the samples-specific and glacier-specific me
 
 ### 1.3.5 Glaciological metrics
 
-|metric                                |metric ID        |unit            |            |
+|metric                                |metric ID        |unit            |Replicates  |
 |--------------------------------------|-----------------|----------------|------------|
 |Randolph Glacier Inventory (version 6)|RGI v.6          |                |1           |
 |Glacier type (GLIMS)                  |GLIMSID          |ID              |1           |
