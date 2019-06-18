@@ -111,9 +111,8 @@ This section contains a list of all the samples-specific and glacier-specific me
 
 |metric                                |metric ID        |unit            |
 |--------------------------------------|-----------------|----------------|
-|ID of the glacier                     |glacier          |str             |
-|Name of the glacier                   |name             |str             |
-|GLIMS ID                              |GLIMSID          |ID              |
+|Randolph Glacier Inventory (version 6)|RGI v.6          |                |
+|Glacier type (GLIMS)                  |GLIMSID          |ID              |
 |Catchment area                        |A                |km2             |
 |Glacier surface area                  |SA               |km2             |
 |Glacier minimal elevation             |gl_min_el        |m               |
