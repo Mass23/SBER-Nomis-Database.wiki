@@ -94,10 +94,8 @@ This section contains a list of all the samples-specific and glacier-specific me
 |Total Suspended Solids Mineral Illite   |TSS_5b       |%                |1 up        |
 |Total Suspended Solids Mineral Kaolinite|TSS_5c       |%                |1 up        |
 |Total Suspended Solids Mineral Smectite |TSS_5d       |%                |1 up        |
-
-|Bedload geochemistry 10 Major elements  |             |%                |1           |
-|Bedload geochemistry 40 Trace elements  |             |ppm              |1           |
-
+|Bedload geochemistry 10 Major elements  |To define    |%                |1           |
+|Bedload geochemistry 40 Trace elements  |To define    |ppm              |1           |
 |Ion 1:                                  |i1_          |μg l-1           |1 up        |
 |Ion 2:                                  |i2_          |μg l-1           |1 up        |
 |Ion 3:                                  |i3_          |μg l-1           |1 up        |
