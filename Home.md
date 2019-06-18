@@ -37,7 +37,7 @@ This section contains a list of all the samples-specific and glacier-specific me
 |pH                                      |ph           |pH               |            |
 |Conductivity                            |Eh           |μS cm-1          |1           |
 |Turbidity                               |turb         |NTU              |1           |
-|Dissolved oxygen                        |             |                 |            |
+|Dissolved oxygen                        |DO           |mg l-1           |            |
 |Air CO2                                 |air_CO2      |ppm              |            |
 |Water CO2                               |w_CO2        |                 |            |
 |Rock DNA present                        |rock_DNA     |boolean          |            |
@@ -104,8 +104,8 @@ This section contains a list of all the samples-specific and glacier-specific me
 |Nutrients 2:                            |n2_          |μg l-1           |            |
 |Nutrients 3:                            |n3_          |μg l-1           |            |
 |Nutrients 4:                            |n4_          |μg l-1           |            |
-|Hydrogen stable isotope                 |             |                 |            |
-|Oxygen stable isotope                   |             |                 |            |
+|Hydrogen stable isotope                 |d(D_H)       |per_mil          |            |
+|Oxygen stable isotope                   |d(18_16)     |per_mil          |            |
 
 ### 1.3.5 Glaciological metrics
 
