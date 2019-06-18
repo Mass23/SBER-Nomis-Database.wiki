@@ -66,12 +66,12 @@ This section contains a list of all the samples-specific and glacier-specific me
 
 |Metric                                  |Metric ID    |Unit             |Replicates  |
 |----------------------------------------|-------------|-----------------|------------|
-|Dissolved organic carbon                |DOC          |μg l-1           |            |
-|Absorbance at 254 nm	                 |Abs254       |m-1              |            |
-|Absorbance at 300 nm	                 |Abs300       |m-1              |            |
-|Specific UV Absorbance	                 |SUVA	       |mg C l-1 m-1     |            |
-|E2:E3 (Abs 250:365 nm)	                 |E2:E3	       |proportion       |            |
-|E4:E6 (Abs 465:665 nm)	                 |E4:E6	       |proportion       |            |
+|Dissolved organic carbon                |DOC          |μg l-1           |3 up        |
+|Absorbance at 254 nm	                 |Abs254       |m-1              |?           |
+|Absorbance at 300 nm	                 |Abs300       |m-1              |?           |
+|Specific UV Absorbance	                 |SUVA	       |mg C l-1 m-1     |?           |
+|E2:E3 (Abs 250:365 nm)	                 |E2:E3	       |proportion       |?           |
+|E4:E6 (Abs 465:665 nm)	                 |E4:E6	       |proportion       |?           |
 |Slope  Absorbance range 275-295 nm	 |S275-295     |nm-1             |            |
 |Slope  Absorbance range 350-400 nm	 |S350-400     |nm-1             |            |
 |Slope  Absorbance range 300-700 nm	 |S300-700     |nm-1             |            |
@@ -85,42 +85,44 @@ This section contains a list of all the samples-specific and glacier-specific me
 |Coble peak m	                         |coble_m      |RU               |            |
 |Coble peak c	                         |coble_c      |RU               |            |
 |Coble peak r	                         |coble_r      |RU               |            |
-|Total Suspended Solids Mineral Quartz   |TSS_1        |%                |            |
-|Total Suspended Solids Mineral Feldspar |TSS_2        |%                |            |
-|Total Suspended Solids Mineral Micas	 |TSS_3        |%                |            |
-|Total Suspended Solids Mineral Calcite  |TSS_4	       |%                |            |
-|Total Suspended Solids Mineral Clay     |TSS_5        |%                |            |
-|Total Suspended Solids Mineral Chlorite |TSS_5a       |%                |            |
-|Total Suspended Solids Mineral Illite   |TSS_5b       |%                |            |
-|Total Suspended Solids Mineral Kaolinite|TSS_5c       |%                |            |
-|Total Suspended Solids Mineral Smectite |TSS_5d       |%                |            |
-|Bedload geochemistry 10 Major elements  |             |%                |            |
-|Bedload geochemistry 40 Trace elements  |             |ppm              |            |
-|Ion 1:                                  |i1_          |μg l-1           |            |
-|Ion 2:                                  |i2_          |μg l-1           |            |
-|Ion 3:                                  |i3_          |μg l-1           |            |
-|Ion 4:                                  |i4_          |μg l-1           |            |
-|Nutrients 1:                            |n1_          |μg l-1           |            |
-|Nutrients 2:                            |n2_          |μg l-1           |            |
-|Nutrients 3:                            |n3_          |μg l-1           |            |
-|Nutrients 4:                            |n4_          |μg l-1           |            |
-|Hydrogen stable isotope                 |d(D_H)       |per_mil          |            |
-|Oxygen stable isotope                   |d(18_16)     |per_mil          |            |
+|Total Suspended Solids Mineral Quartz   |TSS_1        |%                |1 up        |
+|Total Suspended Solids Mineral Feldspar |TSS_2        |%                |1 up        |
+|Total Suspended Solids Mineral Micas	 |TSS_3        |%                |1 up        |
+|Total Suspended Solids Mineral Calcite  |TSS_4	       |%                |1 up        |
+|Total Suspended Solids Mineral Clay     |TSS_5        |%                |1 up        |
+|Total Suspended Solids Mineral Chlorite |TSS_5a       |%                |1 up        |
+|Total Suspended Solids Mineral Illite   |TSS_5b       |%                |1 up        |
+|Total Suspended Solids Mineral Kaolinite|TSS_5c       |%                |1 up        |
+|Total Suspended Solids Mineral Smectite |TSS_5d       |%                |1 up        |
+
+|Bedload geochemistry 10 Major elements  |             |%                |1           |
+|Bedload geochemistry 40 Trace elements  |             |ppm              |1           |
+
+|Ion 1:                                  |i1_          |μg l-1           |1 up        |
+|Ion 2:                                  |i2_          |μg l-1           |1 up        |
+|Ion 3:                                  |i3_          |μg l-1           |1 up        |
+|Ion 4:                                  |i4_          |μg l-1           |1 up        |
+|Nutrients 1:                            |n1_          |μg l-1           |1 up        |
+|Nutrients 2:                            |n2_          |μg l-1           |1 up        |
+|Nutrients 3:                            |n3_          |μg l-1           |1 up        |
+|Nutrients 4:                            |n4_          |μg l-1           |1 up        |
+|Hydrogen stable isotope                 |d(D_H)       |per_mil          |1 up        |
+|Oxygen stable isotope                   |d(18_16)     |per_mil          |1 up        |
 
 ### 1.3.5 Glaciological metrics
 
-|metric                                |metric ID        |unit            |
-|--------------------------------------|-----------------|----------------|
-|Randolph Glacier Inventory (version 6)|RGI v.6          |                |
-|Glacier type (GLIMS)                  |GLIMSID          |ID              |
-|Catchment area                        |A                |km2             |
-|Glacier surface area                  |SA               |km2             |
-|Glacier minimal elevation             |gl_min_el        |m               |
-|Glacier maximal elevation             |gl_max_el        |m               |
-|Mass balance information              |MB               |boolean         |
-|Upper sampling point distance to snout|snout_dist       |km              |
-|Upper to lower sampling point distance|up_dn_dist       |km              |
-|Ice volume loss between upper/lower   |ΔV               |km3             |
-|Debris coverage                       |DC               |boolean         |
-|Waterfall before sampling point       |waterfall        |boolean         |
-|Surrounding vegetation                |veg              |boolean         |
+|metric                                |metric ID        |unit            |            |
+|--------------------------------------|-----------------|----------------|------------|
+|Randolph Glacier Inventory (version 6)|RGI v.6          |                |1           |
+|Glacier type (GLIMS)                  |GLIMSID          |ID              |1           |
+|Catchment area                        |A                |km2             |1           |
+|Glacier surface area                  |SA               |km2             |1           |
+|Glacier minimal elevation             |gl_min_el        |m               |1           |
+|Glacier maximal elevation             |gl_max_el        |m               |1           |
+|Mass balance information              |MB               |boolean         |1           |
+|Upper sampling point distance to snout|snout_dist       |km              |1           |
+|Upper to lower sampling point distance|up_dn_dist       |km              |1           |
+|Ice volume loss between upper/lower   |ΔV               |km3             |1           |
+|Debris coverage                       |DC               |boolean         |1           |
+|Waterfall before sampling point       |waterfall        |boolean         |1           |
+|Surrounding vegetation                |veg              |boolean         |1           |
