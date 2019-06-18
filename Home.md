@@ -39,7 +39,7 @@ This section contains a list of all the samples-specific and glacier-specific me
 |Turbidity                               |turb         |NTU              |1           |
 |Dissolved oxygen                        |DO           |mg l-1           |            |
 |Air CO2                                 |air_CO2      |ppm              |            |
-|Water CO2                               |w_CO2        |                 |            |
+|Water CO2                               |w_CO2        |mATM             |            |
 |Rock DNA present                        |rock_DNA     |boolean          |            |
 
 
