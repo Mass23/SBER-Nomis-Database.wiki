@@ -102,10 +102,12 @@ This section contains a list of all the samples-specific and glacier-specific me
 |Ion 4:Calcium                           |i4_Ca        |μg l-1           |1 up        |
 |Ion 5:Chloride                          |i4_Cl        |μg l-1           |1 up        |
 |Ion 6:Sulfate                           |i4_SO4       |μg l-1           |1 up        |
-|Nutrients 1:                            |n1_          |μg l-1           |1 up        |
-|Nutrients 2:                            |n2_          |μg l-1           |1 up        |
-|Nutrients 3:                            |n3_          |μg l-1           |1 up        |
-|Nutrients 4:                            |n4_          |μg l-1           |1 up        |
+|Nutrients 1:Total Nitrogen              |n1_TN         |μg l-1           |1 up        |
+|Nutrients 2:Total phosphorus            |n2_TP         |μg l-1           |1 up        |
+|Nutrients 3:Soluble reactive phosphorus |n3_SRP       |μg l-1           |1 up        |
+|Nutrients 4:Ammonium                    |n4_NH4       |μg l-1           |1 up        |
+|Nutrients 5:Nitrate                     |n5_NO3        |μg l-1           |1 up        |
+|Nutrients 6:Nitrite                     |n6_NO2       |μg l-1           |1 up        |
 |Hydrogen stable isotope                 |d(D_H)       |per_mil          |1 up        |
 |Oxygen stable isotope                   |d(18_16)     |per_mil          |1 up        |
 
