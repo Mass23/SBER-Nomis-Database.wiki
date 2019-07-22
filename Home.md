@@ -27,12 +27,12 @@ This section contains a list of all the samples-specific and glacier-specific me
 
 |Metric                                  |Metric ID    |Unit             |Replicates  |
 |----------------------------------------|-------------|-----------------|------------|
-|Country                                 |country      |str              |1           |
-|Sampling date                           |date         |YYYY/MM/DD       |1           |
-|Sampling time                           |time         |HH:MM            |1           |
-|Longitude                               |long         |decimal degrees  |1           |
-|Latitude                                |lat          |decimal degrees  |1           |
-|Altitude                                |alt          |m.a.s.l.         |1           |
+|Country(common)                         |country      |str              |1           |
+|Sampling date(common)                   |date         |YYYY/MM/DD       |1           |
+|Sampling time(common)                   |time         |HH:MM            |1           |
+|Longitude(common)                       |long         |decimal degrees  |1           |
+|Latitude(common)                        |lat          |decimal degrees  |1           |
+|Altitude(common)                        |alt          |m.a.s.l.         |1           |
 |Water temperature                       |water_temp   |℃               |1           |
 |pH                                      |ph           |pH               |1           |
 |Conductivity                            |Eh           |μS cm-1          |1           |
