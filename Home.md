@@ -37,10 +37,10 @@ This section contains a list of all the samples-specific and glacier-specific me
 |pH                                      |ph           |pH               |1           |
 |Conductivity                            |Eh           |μS cm-1          |1           |
 |Turbidity                               |turb         |NTU              |1           |
-|Dissolved oxygen                        |DO           |mg l-1           |            |
-|Air CO2                                 |air_CO2      |ppm              |            |
-|Water CO2                               |w_CO2        |mATM             |            |
-|Rock DNA present                        |rock_DNA     |boolean          |            |
+|Dissolved oxygen                        |DO           |mg l-1           |1           |
+|Air CO2                                 |air_CO2      |ppm              |1           |
+|Water CO2                               |w_CO2        |mATM             |1           |
+|Rock DNA present                        |rock_DNA     |boolean          |1           |
 
 
 ### 1.3.2 Microbial metrics
