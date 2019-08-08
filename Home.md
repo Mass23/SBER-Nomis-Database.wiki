@@ -55,10 +55,10 @@ This section contains a list of all the samples-specific and glacier-specific me
 |Enzyme 3: leucine aminopeptidase        |e3_LAP       |nmol g-1 h-1     |3           |            
 |Enzyme 4: β-1,4-n-acetylglucosaminidase |e4_NAG       |nmol g-1 h-1     |3           |            
 |Enzyme 5: Acid (alkaline) phosphatase   |e5_AP        |nmol g-1 h-1     |3           |            
-|Bacterial-production                    |BP           |                 |            |
-|Water bacterial abundance               |w_BA         |cells ml-1       |            |
-|Sediment bacterial abundance            |s_BA         |cells g-1        |            |
-|Respiration                             |resp         |mg O2 g-1 h-1    |            |
+|Bacterial-production                    |BP           |[ngC g-1 h-1]    |2           |
+|Water bacterial abundance               |w_BA         |cells ml-1       |1           |
+|Sediment bacterial abundance            |s_BA         |cells g-1        |2           |
+|Respiration                             |resp         |mg O2 g-1 h-1    |2           |
 
 
 ### 1.3.3 Biogeochemical metrics
