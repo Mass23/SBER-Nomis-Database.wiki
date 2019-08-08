@@ -96,12 +96,12 @@ This section contains a list of all the samples-specific and glacier-specific me
 |Total Suspended Solids Mineral Smectite |TSS_5d       |%                |1 up        |
 |Bedload geochemistry 10 Major elements  |To define    |%                |1           |
 |Bedload geochemistry 40 Trace elements  |To define    |ppm              |1           |
-|Ion 1:Sodium                            |i1_NA        |μg l-1           |1 up        |
+|Ion 1:Sodium                            |i1_Na        |μg l-1           |1 up        |
 |Ion 2:Potassium                         |i2_K         |μg l-1           |1 up        |
 |Ion 3:Magnesium                         |i3_Mg        |μg l-1           |1 up        |
 |Ion 4:Calcium                           |i4_Ca        |μg l-1           |1 up        |
-|Ion 5:Chloride                          |i4_Cl        |μg l-1           |1 up        |
-|Ion 6:Sulfate                           |i4_SO4       |μg l-1           |1 up        |
+|Ion 5:Chloride                          |i5_Cl        |μg l-1           |1 up        |
+|Ion 6:Sulfate                           |i6_SO4       |μg l-1           |1 up        |
 |Nutrients 1:Total Nitrogen              |n1_TN         |μg l-1           |1 up        |
 |Nutrients 2:Total phosphorus            |n2_TP         |μg l-1           |1 up        |
 |Nutrients 3:Soluble reactive phosphorus |n3_SRP       |μg l-1           |1 up        |
