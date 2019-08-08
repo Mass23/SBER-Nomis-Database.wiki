@@ -59,7 +59,6 @@ This section contains a list of all the samples-specific and glacier-specific me
 |Water bacterial abundance               |w_BA         |cells ml-1       |            |
 |Sediment bacterial abundance            |s_BA         |cells g-1        |            |
 |Respiration                             |resp         |mg O2 g-1 h-1    |            |
-|Bacterial growth efficiency             |BGE          |                 |            |
 
 
 ### 1.3.3 Biogeochemical metrics
