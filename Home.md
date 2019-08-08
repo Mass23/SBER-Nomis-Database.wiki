@@ -67,24 +67,24 @@ This section contains a list of all the samples-specific and glacier-specific me
 |----------------------------------------|-------------|-----------------|------------|
 |Dissolved organic carbon                |DOC          |μg l-1           |3 up        |
 |Dissolved organic matter                |DOM          |μg l-1           |3 up        |
-|Absorbance at 254 nm	                 |Abs254       |m-1              |3           |
-|Absorbance at 300 nm	                 |Abs300       |m-1              |3           |
-|Specific UV Absorbance	                 |SUVA	       |mg C l-1 m-1     |3           |
-|E2:E3 (Abs 250:365 nm)	                 |E2:E3	       |proportion       |3           |
-|E4:E6 (Abs 465:665 nm)	                 |E4:E6	       |proportion       |3           |
-|Slope  Absorbance range 275-295 nm	 |S275-295     |nm-1             |3           |
-|Slope  Absorbance range 350-400 nm	 |S350-400     |nm-1             |3           |
-|Slope  Absorbance range 300-700 nm	 |S300-700     |nm-1             |3           |
-|Slope ratio (275-295:350-400nm)	 |SR	       |proportion       |3           |
-|biological index	                 |BIX	       |proportion       |3           |
-|fluorescence index	                 |FI	       |proportion       |3           |
-|humification index	                 |HIX	       |proportion       |3           |
-|Coble peak b	                         |coble_b      |RU               |3           |
-|Coble peak t	                         |coble_t      |RU               |3           |
-|Coble peak a                            |coble_a      |RU               |3           |
-|Coble peak m	                         |coble_m      |RU               |3           |
-|Coble peak c	                         |coble_c      |RU               |3           |
-|Coble peak r	                         |coble_r      |RU               |3           |
+|Absorbance at 254 nm	                 |Abs254       |m-1              |3 up        |
+|Absorbance at 300 nm	                 |Abs300       |m-1              |3 up        |
+|Specific UV Absorbance	                 |SUVA	       |mg C l-1 m-1     |3 up        |
+|E2:E3 (Abs 250:365 nm)	                 |E2:E3	       |proportion       |3 up        |
+|E4:E6 (Abs 465:665 nm)	                 |E4:E6	       |proportion       |3 up        |
+|Slope  Absorbance range 275-295 nm	 |S275-295     |nm-1             |3 up        |
+|Slope  Absorbance range 350-400 nm	 |S350-400     |nm-1             |3 up        |
+|Slope  Absorbance range 300-700 nm	 |S300-700     |nm-1             |3 up        |
+|Slope ratio (275-295:350-400nm)	 |SR	       |proportion       |3 up        |
+|biological index	                 |BIX	       |proportion       |3 up        |
+|fluorescence index	                 |FI	       |proportion       |3 up        |
+|humification index	                 |HIX	       |proportion       |3 up        |
+|Coble peak b	                         |coble_b      |RU               |3 up        |
+|Coble peak t	                         |coble_t      |RU               |3 up        |
+|Coble peak a                            |coble_a      |RU               |3 up        |
+|Coble peak m	                         |coble_m      |RU               |3 up        |
+|Coble peak c	                         |coble_c      |RU               |3 up        |
+|Coble peak r	                         |coble_r      |RU               |3 up        |
 |Total Suspended Solids Mineral Quartz   |TSS_1        |%                |1 up        |
 |Total Suspended Solids Mineral Feldspar |TSS_2        |%                |1 up        |
 |Total Suspended Solids Mineral Micas	 |TSS_3        |%                |1 up        |
@@ -102,11 +102,11 @@ This section contains a list of all the samples-specific and glacier-specific me
 |Ion 4:Calcium                           |i4_Ca        |μg l-1           |1 up        |
 |Ion 5:Chloride                          |i5_Cl        |μg l-1           |1 up        |
 |Ion 6:Sulfate                           |i6_SO4       |μg l-1           |1 up        |
-|Nutrients 1:Total Nitrogen              |n1_TN         |μg l-1           |1 up        |
-|Nutrients 2:Total phosphorus            |n2_TP         |μg l-1           |1 up        |
+|Nutrients 1:Total Nitrogen              |n1_TN        |μg l-1           |1 up        |
+|Nutrients 2:Total phosphorus            |n2_TP        |μg l-1           |1 up        |
 |Nutrients 3:Soluble reactive phosphorus |n3_SRP       |μg l-1           |1 up        |
 |Nutrients 4:Ammonium                    |n4_NH4       |μg l-1           |1 up        |
-|Nutrients 5:Nitrate                     |n5_NO3        |μg l-1           |1 up        |
+|Nutrients 5:Nitrate                     |n5_NO3       |μg l-1           |1 up        |
 |Nutrients 6:Nitrite                     |n6_NO2       |μg l-1           |1 up        |
 |Hydrogen stable isotope                 |d(D_H)       |per_mil          |1 up        |
 |Oxygen stable isotope                   |d(18_16)     |per_mil          |1 up        |
