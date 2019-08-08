@@ -56,8 +56,8 @@ This section contains a list of all the samples-specific and glacier-specific me
 |Enzyme 4: β-1,4-n-acetylglucosaminidase |e4_NAG       |nmol g-1 h-1     |3           |            
 |Enzyme 5: Acid (alkaline) phosphatase   |e5_AP        |nmol g-1 h-1     |3           |            
 |Bacterial-production                    |BP           |[ngC g-1 h-1]    |2           |
-|Water bacterial abundance               |w_BA         |cells ml-1       |1           |
-|Sediment bacterial abundance            |s_BA         |cells g-1        |2           |
+|Water bacterial abundance               |wBA          |cells ml-1       |1           |
+|Sediment bacterial abundance            |sBA          |cells g-1        |2           |
 |Respiration                             |resp         |mg O2 g-1 h-1    |2           |
 
 
