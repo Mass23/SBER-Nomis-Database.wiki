@@ -66,24 +66,25 @@ This section contains a list of all the samples-specific and glacier-specific me
 |Metric                                  |Metric ID    |Unit             |Replicates  |
 |----------------------------------------|-------------|-----------------|------------|
 |Dissolved organic carbon                |DOC          |μg l-1           |3 up        |
-|Absorbance at 254 nm	                 |Abs254       |m-1              |?           |
-|Absorbance at 300 nm	                 |Abs300       |m-1              |?           |
-|Specific UV Absorbance	                 |SUVA	       |mg C l-1 m-1     |?           |
-|E2:E3 (Abs 250:365 nm)	                 |E2:E3	       |proportion       |?           |
-|E4:E6 (Abs 465:665 nm)	                 |E4:E6	       |proportion       |?           |
-|Slope  Absorbance range 275-295 nm	 |S275-295     |nm-1             |            |
-|Slope  Absorbance range 350-400 nm	 |S350-400     |nm-1             |            |
-|Slope  Absorbance range 300-700 nm	 |S300-700     |nm-1             |            |
-|Slope ratio (275-295:350-400nm)	 |SR	       |proportion       |            |
-|biological index	                 |BIX	       |proportion       |            |
-|fluorescence index	                 |FI	       |proportion       |            |
-|humification index	                 |HIX	       |proportion       |            |
-|Coble peak b	                         |coble_b      |RU               |            |
-|Coble peak t	                         |coble_t      |RU               |            |
-|Coble peak a                            |coble_a      |RU               |            |
-|Coble peak m	                         |coble_m      |RU               |            |
-|Coble peak c	                         |coble_c      |RU               |            |
-|Coble peak r	                         |coble_r      |RU               |            |
+|Dissolved organic matter                |DOM          |μg l-1           |3 up        |
+|Absorbance at 254 nm	                 |Abs254       |m-1              |3           |
+|Absorbance at 300 nm	                 |Abs300       |m-1              |3           |
+|Specific UV Absorbance	                 |SUVA	       |mg C l-1 m-1     |3           |
+|E2:E3 (Abs 250:365 nm)	                 |E2:E3	       |proportion       |3           |
+|E4:E6 (Abs 465:665 nm)	                 |E4:E6	       |proportion       |3           |
+|Slope  Absorbance range 275-295 nm	 |S275-295     |nm-1             |3           |
+|Slope  Absorbance range 350-400 nm	 |S350-400     |nm-1             |3           |
+|Slope  Absorbance range 300-700 nm	 |S300-700     |nm-1             |3           |
+|Slope ratio (275-295:350-400nm)	 |SR	       |proportion       |3           |
+|biological index	                 |BIX	       |proportion       |3           |
+|fluorescence index	                 |FI	       |proportion       |3           |
+|humification index	                 |HIX	       |proportion       |3           |
+|Coble peak b	                         |coble_b      |RU               |3           |
+|Coble peak t	                         |coble_t      |RU               |3           |
+|Coble peak a                            |coble_a      |RU               |3           |
+|Coble peak m	                         |coble_m      |RU               |3           |
+|Coble peak c	                         |coble_c      |RU               |3           |
+|Coble peak r	                         |coble_r      |RU               |3           |
 |Total Suspended Solids Mineral Quartz   |TSS_1        |%                |1 up        |
 |Total Suspended Solids Mineral Feldspar |TSS_2        |%                |1 up        |
 |Total Suspended Solids Mineral Micas	 |TSS_3        |%                |1 up        |
