@@ -11,14 +11,14 @@ Welcome to the SBER-Nomis-Database wiki!
 
 - Glacier: glacier unique identifier
 - Location: UP or DN
-- Patch: 1,2 or 3
+- Patch: A,B or C
 
 |glacier    |location     |patch        | metric[unit]|
 |-----------|-------------|-------------|-------------|
-|GL1        |UP           |1            |45.6         |
-|GL1        |UP           |2            |35.6         |
-|GL1        |UP           |3            |25.6         |
-|GL1        |DN           |1            |40.6         |
+|GL1        |UP           |A            |45.6         |
+|GL1        |UP           |B            |35.6         |
+|GL1        |UP           |C            |25.6         |
+|GL1        |DN           |A            |40.6         |
 
 ## 1.3 Metrics and units
 This section contains a list of all the samples-specific and glacier-specific metrics with the corresponding unit and replicate number.
@@ -33,7 +33,7 @@ This section contains a list of all the samples-specific and glacier-specific me
 |Longitude(common)                       |long         |decimal degrees  |1           |
 |Latitude(common)                        |lat          |decimal degrees  |1           |
 |Altitude(common)                        |alt          |m.a.s.l.         |1           |
-|Water temperature                       |water_temp   |℃               |1           |
+|Water temperature                       |water_temp   |℃                |1           |
 |pH                                      |ph           |pH               |1           |
 |Conductivity                            |Eh           |μS cm-1          |1           |
 |Turbidity                               |turb         |NTU              |1           |
